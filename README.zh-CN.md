@@ -75,6 +75,14 @@ git clone https://github.com/fundoc-io/agent-skills.git
 
 从 [skills/](skills/) 选择需要的 **完整 Skill 目录**，连同 `references/` 一起复制到 Codex、Claude Code 或其他兼容工具支持的项目级或用户级 Skill 位置。不要只复制 `SKILL.md`，也不要把整个仓库当成一个 Skill。更新时重新获取源码，将本地修改备份到搜索路径外，再替换旧目录。
 
+### 使用 AI Agent 安装
+
+你可以让 AI 编程 Agent 代为安装并配置这些 Skill。复制下面的指令并发送给你的 Agent：
+
+```text
+Read https://raw.githubusercontent.com/fundoc-io/agent-skills/main/INSTALL.md and follow its instructions to install and configure Agent Skills for my current environment.
+```
+
 ## 推荐配套 Skill（Recommended Complementary Skills）
 
 以下可选能力由 [Google Gemini DemoLab](https://github.com/google-gemini/demolab) 独立维护。本项目不复制其源码、不捆绑或自动安装；它们不是强制依赖，也不替代工程实施与质量审计。
@@ -86,7 +94,7 @@ git clone https://github.com/fundoc-io/agent-skills.git
 
 ## 项目资料
 
-- [使用指南](docs/USAGE.md) · [设计取舍](docs/DESIGN-PRINCIPLES.md) · [维护、迁移及验证边界](docs/MAINTENANCE.md)
+- [使用指南](docs/USAGE.md) · [Agent 辅助安装](INSTALL.md) · [设计取舍](docs/DESIGN-PRINCIPLES.md) · [维护、迁移及验证边界](docs/MAINTENANCE.md)
 - [评估场景](evaluation/scenarios.md) · [试用提示](evaluation/first-trial-handoff.md) · [版本记录](CHANGELOG.md)
 - [Apache-2.0](LICENSE) · [来源与归属](SOURCES.md)
 

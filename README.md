@@ -75,6 +75,14 @@ git clone https://github.com/fundoc-io/agent-skills.git
 
 From [skills/](skills/), copy each **entire skill directory**, including `references/`, into the project or user skills location supported by your agent (Codex, Claude Code or another compatible tool). Do not copy just `SKILL.md` or install the repository as one skill. To update, fetch a fresh copy and replace the old directory after backing up local edits outside the discovery path.
 
+### Install with your AI Agent
+
+You can ask your AI coding agent to install and configure these skills for you. Copy and send the following instruction to your agent:
+
+```text
+Read https://raw.githubusercontent.com/fundoc-io/agent-skills/main/INSTALL.md and follow its instructions to install and configure Agent Skills for my current environment.
+```
+
 ## Recommended Complementary Skills
 
 These optional skills are maintained independently by [Google Gemini DemoLab](https://github.com/google-gemini/demolab). We do not copy, bundle or automatically install them. They are not dependencies or substitutes for implementation and engineering review.
@@ -86,7 +94,7 @@ Consult the upstream instructions for prerequisites and installation.
 
 ## Project resources
 
-- [Usage](docs/USAGE.md) · [Design decisions](docs/DESIGN-PRINCIPLES.md) · [Maintenance, migration and validation limits](docs/MAINTENANCE.md) (Chinese)
+- [Usage](docs/USAGE.md) · [Agent-assisted installation](INSTALL.md) · [Design decisions](docs/DESIGN-PRINCIPLES.md) · [Maintenance, migration and validation limits](docs/MAINTENANCE.md) (Chinese)
 - [Evaluation scenarios](evaluation/scenarios.md) · [Trial prompts](evaluation/first-trial-handoff.md) · [Changelog](CHANGELOG.md)
 - [Apache-2.0](LICENSE) · [Sources and attribution](SOURCES.md)
 
