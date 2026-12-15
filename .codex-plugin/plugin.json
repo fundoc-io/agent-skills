@@ -1,0 +1,16 @@
+{
+  "name": "agent-skills",
+  "version": "0.5.2",
+  "description": "Reusable agent skills for document-guided execution, software engineering practices, and engineering quality review.",
+  "author": {
+    "name": "fundoc-io"
+  },
+  "repository": "https://github.com/fundoc-io/agent-skills",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Skills",
+    "shortDescription": "Track long tasks, implement changes and review engineering quality.",
+    "category": "Productivity"
+  }
+}

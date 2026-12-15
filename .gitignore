@@ -1,0 +1,28 @@
+# Execution state, test installations and disposable evaluation results
+/docs/.execution/
+/evaluation/.runs/
+/.agents/skills/
+/.codex/
+/skills-lock.json
+/.venv/
+/node_modules/
+/*.log
+/dist/
+/SHA256SUMS
+/*.zip
+
+# Local editor and OS artifacts
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
+*.pyc
+
+# Local secrets (keep shareable examples)
+.env
+.env.*
+!.env.example
+/.npmrc
+/.secrets/
