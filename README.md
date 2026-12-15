@@ -21,7 +21,7 @@ Example: “Review the importer change and its callers. Show how a malformed sna
 
 ## Install and update
 
-Pick **one** channel per skill. Avoid duplicate names across project, user and plugin locations. GitHub sources require access while the repository is private. The default branch is `main`. After installing or updating, start a fresh session and check what the agent discovers.
+Pick **one** channel per skill. Avoid duplicate names across project, user and plugin locations. This repository is public on GitHub, so the documented clone, ZIP and Skills CLI examples do not require repository credentials; a private fork still needs the corresponding access. The default branch is `main`. After installing or updating, start a fresh session and check what the agent discovers.
 
 ### Codex Plugin Marketplace — full suite
 

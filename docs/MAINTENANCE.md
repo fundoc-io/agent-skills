@@ -36,6 +36,8 @@ python scripts/validate.py
 
 ### GitHub 来源与验证边界
 
-2026-12-15，以已认证身份从私有仓库的 `main`（`2668202`）复验。Marketplace 注册、安装和刷新成功；Codex 返回 `Agent Skills`、`0.5.2`，四个启用条目均指向安装缓存。Skills CLI 列出四项，项目级单选与全选、隔离用户级全选成功；两种范围均跟踪 `fundoc-io/agent-skills`，按来源检查和更新均显示已是最新。克隆和 GitHub ZIP 分别复制验证，所有整套安装的 22 个 Skill 文件均与源码一致。远端没有更高版本，实际升级差异由上述受控 Git 试验覆盖。
+2026-12-15，公开前以已认证身份从私有仓库的 `main`（`2668202`）复验。Marketplace 注册、安装和刷新成功；Codex 返回 `Agent Skills`、`0.5.2`，四个启用条目均指向安装缓存。Skills CLI 列出四项，项目级单选与全选、隔离用户级全选成功；两种范围均跟踪 `fundoc-io/agent-skills`，按来源检查和更新均显示已是最新。远端没有更高版本，实际升级差异由上述受控 Git 试验覆盖。
 
-这不是公开匿名访问或桌面界面实测。公开后需在无凭据、无旧缓存的环境重试 Marketplace、Skills CLI、克隆和 ZIP；桌面界面及其他 Agent 另按目标环境验证。行为试用和未运行的反例见[评估场景](../evaluation/scenarios.md)。公开、打标签、发布 Release 和外部目录上架均是独立操作。
+仓库随后改为 **Public**。使用公开 URL、未提供仓库认证凭据且没有复用旧安装缓存的隔离临时目录补验：`git clone`、GitHub ZIP 下载、Skills CLI `add --list` 均成功；Skills CLI 公开项目级单选安装也成功发现并复制 `engineering-quality-review`。公开克隆与 ZIP 各包含 22 个 Skill 文件，和本地 `skills/` 的文件哈希一致。Codex Marketplace 的可见性和安装仍取决于客户端登录状态及工作区策略；此前已完成的已认证 Marketplace 试验继续作为该渠道的证据，未将其推断为匿名桌面验证。仓库当前没有 tag 或 GitHub Release。
+
+这些结果验证的是公开来源可访问及安装路径，不代表真实 Agent 行为已经改善；行为试用和未运行的反例见[评估场景](../evaluation/scenarios.md)。桌面界面及其他 Agent 仍需按目标环境验证。公开、打标签、发布 Release 和外部目录上架均是独立操作。
